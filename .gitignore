@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.vscode/
+__pycache__/
+*.pyc
+.vscode/
+# Ignore datasets and large model weights
+data/
+*.pkl
